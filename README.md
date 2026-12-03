@@ -23,9 +23,14 @@
   src="https://github.com/user-attachments/assets/13a03b97-8de7-45e4-805a-00870b7871d6" />
 <img width="45" height="45" alt="image" hspace="7"
   src="https://github.com/user-attachments/assets/85203e2a-5db8-4967-bd70-b8a2372f893f" />
-  ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) 
-  ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
-  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+<img width="45" height="45" alt="Laravel" hspace="7" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
+<img width="45" height="45" alt="PHP" hspace="7" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
+<img width="45" height="45" alt="MySQL"  hspace="7"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<img width="45" height="45" alt="Figma" hspace="7"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"  />
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Aryayuda99&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
