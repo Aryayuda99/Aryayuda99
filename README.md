@@ -29,8 +29,6 @@
   src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
 <img width="45" height="45" alt="MySQL"  hspace="7"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-<img width="45" height="45" alt="Figma" hspace="7"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"  />
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Aryayuda99&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
